@@ -2,6 +2,9 @@ import React from "react";
 import { ThreeCanvas } from "@remotion/three";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
+import { AssetModel } from "./AssetModel";
+
+const USE_QUATERNIUS_CHARACTER = false;
 
 const Room: React.FC = () => {
   const frame = useCurrentFrame();
@@ -119,6 +122,9 @@ const Room: React.FC = () => {
         <pointLight position={[-3.6, 1.55, 1.2]} intensity={18} distance={4} color="#ffcb83" />
 
         {/* Animated human placeholder: replace with a licensed Quaternius GLB character */}
+        {USE_QUATERNIUS_CHARACTER ? (
+          <AssetModel src="/models/characters/quaternius-character.glb" position={[personX, 0, 1.15]} scale={1.0} />
+        ) : (
         <group position={[personX, 0, 1.15]} visible={personVisible > 0.01}>
           <group position={[0, 0, 0]}>
             <mesh castShadow position={[0, 1.48, 0]}>
@@ -155,6 +161,7 @@ const Room: React.FC = () => {
             </group>
           </group>
         </group>
+        )}
 
         {/* Foreground depth cue */}
         <mesh position={[0, 0.55, 3.75]} castShadow>
