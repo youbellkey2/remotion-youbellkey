@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "policy": "Only add files whose individual pack license is verified. Prefer CC0 packs so this public repository can redistribute the files.",
+  "assets": [
+    {
+      "id": "quaternius-character",
+      "role": "animated humanoid",
+      "path": "public/models/characters/quaternius-character.glb",
+      "source": "https://quaternius.com/",
+      "license": "PENDING_VERIFICATION",
+      "animationNames": [],
+      "integrated": false,
+      "notes": "Download a CC0 Quaternius pack that includes a rigged character and animations, convert to GLB if needed, then record the exact pack name and clip names."
+    },
+    {
+      "id": "kenney-living-room-props",
+      "role": "furniture and set dressing",
+      "path": "public/models/props/kenney-living-room/",
+      "source": "https://kenney.nl/assets",
+      "license": "PENDING_PACK_SELECTION",
+      "integrated": false,
+      "notes": "Select a CC0 furniture/prop pack; export required meshes as GLB."
+    },
+    {
+      "id": "polyhaven-room-hdri",
+      "role": "environment lighting",
+      "path": "public/hdri/polyhaven-room.hdr",
+      "source": "https://polyhaven.com/",
+      "license": "CC0",
+      "integrated": false,
+      "notes": "Choose and download a suitable HDRI locally; no runtime API dependency."
+    }
+  ]
+}
