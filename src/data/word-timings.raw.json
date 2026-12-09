@@ -1,0 +1,2414 @@
+{
+  "words": [
+    {
+      "text": " Kalo",
+      "start": 0.0,
+      "end": 0.28,
+      "confidence": 0.597,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " kamu",
+      "start": 0.28,
+      "end": 0.52,
+      "confidence": 0.924,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " pasang",
+      "start": 0.52,
+      "end": 0.84,
+      "confidence": 0.961,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " kamera",
+      "start": 0.84,
+      "end": 1.16,
+      "confidence": 0.982,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " di",
+      "start": 1.16,
+      "end": 1.36,
+      "confidence": 0.945,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " depan",
+      "start": 1.36,
+      "end": 1.58,
+      "confidence": 0.981,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " pintu,",
+      "start": 1.58,
+      "end": 2.22,
+      "confidence": 0.884,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " terus",
+      "start": 2.72,
+      "end": 2.78,
+      "confidence": 0.966,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " kabelnya",
+      "start": 2.78,
+      "end": 3.3,
+      "confidence": 0.662,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " kamu",
+      "start": 3.3,
+      "end": 3.5,
+      "confidence": 0.982,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " sambung",
+      "start": 3.5,
+      "end": 3.84,
+      "confidence": 0.895,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " ke",
+      "start": 3.84,
+      "end": 3.92,
+      "confidence": 0.987,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " TV,",
+      "start": 3.92,
+      "end": 4.32,
+      "confidence": 0.698,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " kamu",
+      "start": 4.88,
+      "end": 5.08,
+      "confidence": 0.988,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " udah",
+      "start": 5.08,
+      "end": 5.26,
+      "confidence": 0.872,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " punya",
+      "start": 5.26,
+      "end": 5.52,
+      "confidence": 0.997,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " CCTV.",
+      "start": 5.52,
+      "end": 6.0,
+      "confidence": 0.886,
+      "sentenceId": "S01"
+    },
+    {
+      "text": " Masalahnya,",
+      "start": 6.84,
+      "end": 7.46,
+      "confidence": 0.949,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " TV",
+      "start": 7.72,
+      "end": 7.92,
+      "confidence": 0.883,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " nya",
+      "start": 7.92,
+      "end": 8.1,
+      "confidence": 0.455,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " cuma",
+      "start": 8.1,
+      "end": 8.3,
+      "confidence": 0.933,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " nampilin",
+      "start": 8.3,
+      "end": 8.82,
+      "confidence": 0.865,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " yang",
+      "start": 8.82,
+      "end": 8.92,
+      "confidence": 0.975,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " lagi",
+      "start": 8.92,
+      "end": 9.1,
+      "confidence": 0.865,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " terjadi.",
+      "start": 9.1,
+      "end": 9.56,
+      "confidence": 0.949,
+      "sentenceId": "S02"
+    },
+    {
+      "text": " Kamu",
+      "start": 10.2,
+      "end": 10.44,
+      "confidence": 0.946,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " tinggal",
+      "start": 10.44,
+      "end": 10.66,
+      "confidence": 0.969,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " tidur,",
+      "start": 10.66,
+      "end": 11.1,
+      "confidence": 0.942,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " malingnya",
+      "start": 11.4,
+      "end": 11.72,
+      "confidence": 0.938,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " lewat",
+      "start": 11.72,
+      "end": 11.98,
+      "confidence": 0.893,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " nggak",
+      "start": 11.98,
+      "end": 12.16,
+      "confidence": 0.311,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " ada",
+      "start": 12.16,
+      "end": 12.32,
+      "confidence": 0.969,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " yang",
+      "start": 12.32,
+      "end": 12.44,
+      "confidence": 0.989,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " lihat.",
+      "start": 12.44,
+      "end": 12.66,
+      "confidence": 0.789,
+      "sentenceId": "S03"
+    },
+    {
+      "text": " Biar",
+      "start": 13.14,
+      "end": 13.42,
+      "confidence": 0.623,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " kerekam,",
+      "start": 13.42,
+      "end": 13.88,
+      "confidence": 0.662,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " kameranya",
+      "start": 14.3,
+      "end": 14.7,
+      "confidence": 0.786,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " kamu",
+      "start": 14.7,
+      "end": 14.94,
+      "confidence": 0.992,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " sambung",
+      "start": 14.94,
+      "end": 15.34,
+      "confidence": 0.969,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " ke",
+      "start": 15.34,
+      "end": 15.48,
+      "confidence": 0.987,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " kotak",
+      "start": 15.48,
+      "end": 15.8,
+      "confidence": 0.865,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " yang",
+      "start": 15.8,
+      "end": 15.96,
+      "confidence": 0.967,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " ada",
+      "start": 15.96,
+      "end": 16.26,
+      "confidence": 0.988,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " hardisnya.",
+      "start": 16.26,
+      "end": 17.0,
+      "confidence": 0.697,
+      "sentenceId": "S04"
+    },
+    {
+      "text": " Semua",
+      "start": 17.36,
+      "end": 17.78,
+      "confidence": 0.916,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " yang",
+      "start": 17.78,
+      "end": 17.96,
+      "confidence": 0.994,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " dilihat",
+      "start": 17.96,
+      "end": 18.22,
+      "confidence": 0.839,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " kamera",
+      "start": 18.22,
+      "end": 18.54,
+      "confidence": 0.99,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " di",
+      "start": 18.54,
+      "end": 18.78,
+      "confidence": 0.808,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " simpan,",
+      "start": 18.78,
+      "end": 19.14,
+      "confidence": 0.734,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " bisa",
+      "start": 19.52,
+      "end": 19.66,
+      "confidence": 0.982,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " kamu",
+      "start": 19.66,
+      "end": 19.86,
+      "confidence": 0.983,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " putar",
+      "start": 19.86,
+      "end": 20.14,
+      "confidence": 0.915,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " ulang,",
+      "start": 20.14,
+      "end": 20.46,
+      "confidence": 0.967,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " namanya",
+      "start": 20.92,
+      "end": 21.34,
+      "confidence": 0.98,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " DVR.",
+      "start": 21.34,
+      "end": 22.3,
+      "confidence": 0.739,
+      "sentenceId": "S05"
+    },
+    {
+      "text": " Tapi",
+      "start": 22.76,
+      "end": 23.08,
+      "confidence": 0.982,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " malingnya",
+      "start": 23.08,
+      "end": 23.56,
+      "confidence": 0.915,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " nggak",
+      "start": 23.56,
+      "end": 23.68,
+      "confidence": 0.94,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " lewat",
+      "start": 23.68,
+      "end": 23.9,
+      "confidence": 0.983,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " depan,",
+      "start": 23.9,
+      "end": 24.44,
+      "confidence": 0.991,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " dia",
+      "start": 24.76,
+      "end": 24.88,
+      "confidence": 0.935,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " lewat",
+      "start": 24.88,
+      "end": 25.16,
+      "confidence": 0.976,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " belakang",
+      "start": 25.16,
+      "end": 25.6,
+      "confidence": 0.956,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " yang",
+      "start": 25.6,
+      "end": 25.76,
+      "confidence": 0.933,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " nggak",
+      "start": 25.76,
+      "end": 25.92,
+      "confidence": 0.888,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " kelihatan",
+      "start": 25.92,
+      "end": 26.3,
+      "confidence": 0.939,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " kamera.",
+      "start": 26.3,
+      "end": 26.68,
+      "confidence": 0.992,
+      "sentenceId": "S06"
+    },
+    {
+      "text": " Makanya",
+      "start": 27.62,
+      "end": 28.26,
+      "confidence": 0.766,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " kamu",
+      "start": 28.26,
+      "end": 28.74,
+      "confidence": 0.783,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " pasang",
+      "start": 28.74,
+      "end": 29.06,
+      "confidence": 0.979,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " kamera",
+      "start": 29.06,
+      "end": 29.38,
+      "confidence": 0.963,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " di",
+      "start": 29.38,
+      "end": 29.68,
+      "confidence": 0.943,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " tiap",
+      "start": 29.68,
+      "end": 30.0,
+      "confidence": 0.72,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " sih",
+      "start": 30.0,
+      "end": 30.14,
+      "confidence": 0.235,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " si",
+      "start": 30.14,
+      "end": 30.28,
+      "confidence": 0.634,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " rumah.",
+      "start": 30.28,
+      "end": 30.5,
+      "confidence": 0.863,
+      "sentenceId": "S07"
+    },
+    {
+      "text": " Pandangannya",
+      "start": 31.1,
+      "end": 31.6,
+      "confidence": 0.831,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " dibikin",
+      "start": 31.6,
+      "end": 31.98,
+      "confidence": 0.762,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " saling",
+      "start": 31.98,
+      "end": 32.24,
+      "confidence": 0.972,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " numpuk,",
+      "start": 32.24,
+      "end": 32.66,
+      "confidence": 0.907,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " biar",
+      "start": 32.86,
+      "end": 32.94,
+      "confidence": 0.885,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " nggak",
+      "start": 32.94,
+      "end": 33.06,
+      "confidence": 0.483,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " ada",
+      "start": 33.06,
+      "end": 33.24,
+      "confidence": 0.956,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " celah.",
+      "start": 33.24,
+      "end": 33.62,
+      "confidence": 0.791,
+      "sentenceId": "S08"
+    },
+    {
+      "text": " Sayangnya",
+      "start": 34.12,
+      "end": 34.76,
+      "confidence": 0.955,
+      "sentenceId": "S09"
+    },
+    {
+      "text": " kamera",
+      "start": 34.76,
+      "end": 35.2,
+      "confidence": 0.892,
+      "sentenceId": "S09"
+    },
+    {
+      "text": " itu",
+      "start": 35.2,
+      "end": 35.5,
+      "confidence": 0.974,
+      "sentenceId": "S09"
+    },
+    {
+      "text": " diam",
+      "start": 35.5,
+      "end": 35.68,
+      "confidence": 0.247,
+      "sentenceId": "S09"
+    },
+    {
+      "text": " aja.",
+      "start": 35.68,
+      "end": 36.06,
+      "confidence": 0.884,
+      "sentenceId": "S09"
+    },
+    {
+      "text": " Pas",
+      "start": 36.58,
+      "end": 36.78,
+      "confidence": 0.776,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " kamu",
+      "start": 36.78,
+      "end": 36.96,
+      "confidence": 0.968,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " nonton",
+      "start": 36.96,
+      "end": 37.2,
+      "confidence": 0.977,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " terkamannya,",
+      "start": 37.2,
+      "end": 37.86,
+      "confidence": 0.773,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " malingnya",
+      "start": 38.06,
+      "end": 38.34,
+      "confidence": 0.956,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " udah",
+      "start": 38.34,
+      "end": 38.48,
+      "confidence": 0.913,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " kabur,",
+      "start": 38.48,
+      "end": 38.92,
+      "confidence": 0.915,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " sendal",
+      "start": 39.18,
+      "end": 39.48,
+      "confidence": 0.669,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " kamu",
+      "start": 39.48,
+      "end": 39.76,
+      "confidence": 0.955,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " ikut",
+      "start": 39.76,
+      "end": 39.98,
+      "confidence": 0.981,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " ilang.",
+      "start": 39.98,
+      "end": 40.4,
+      "confidence": 0.884,
+      "sentenceId": "S10"
+    },
+    {
+      "text": " Supaya",
+      "start": 40.84,
+      "end": 41.14,
+      "confidence": 0.861,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " langsung",
+      "start": 41.14,
+      "end": 41.4,
+      "confidence": 0.996,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " ketahuan,",
+      "start": 41.4,
+      "end": 41.92,
+      "confidence": 0.734,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " di",
+      "start": 42.22,
+      "end": 42.26,
+      "confidence": 0.275,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " pintu",
+      "start": 42.26,
+      "end": 42.64,
+      "confidence": 0.917,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " kamu",
+      "start": 42.64,
+      "end": 42.82,
+      "confidence": 0.979,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " tempele",
+      "start": 42.82,
+      "end": 43.18,
+      "confidence": 0.518,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " magnet.",
+      "start": 43.18,
+      "end": 43.48,
+      "confidence": 0.745,
+      "sentenceId": "S11"
+    },
+    {
+      "text": " Dikusannya",
+      "start": 43.94,
+      "end": 44.5,
+      "confidence": 0.768,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " ada",
+      "start": 44.5,
+      "end": 44.94,
+      "confidence": 0.888,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " 2",
+      "start": 44.94,
+      "end": 45.22,
+      "confidence": 0.5,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " lempeng",
+      "start": 45.22,
+      "end": 45.52,
+      "confidence": 0.36,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " kecil",
+      "start": 45.52,
+      "end": 45.84,
+      "confidence": 0.98,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " yang",
+      "start": 45.84,
+      "end": 46.04,
+      "confidence": 0.932,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " nempele",
+      "start": 46.04,
+      "end": 46.6,
+      "confidence": 0.652,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " gara",
+      "start": 46.6,
+      "end": 46.78,
+      "confidence": 0.612,
+      "sentenceId": "S12"
+    },
+    {
+      "text": "-gara",
+      "start": 46.78,
+      "end": 46.9,
+      "confidence": 0.929,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " magnet",
+      "start": 46.9,
+      "end": 47.22,
+      "confidence": 0.939,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " itu.",
+      "start": 47.22,
+      "end": 47.58,
+      "confidence": 0.977,
+      "sentenceId": "S12"
+    },
+    {
+      "text": " Pintunya",
+      "start": 48.02,
+      "end": 48.26,
+      "confidence": 0.936,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " di",
+      "start": 48.26,
+      "end": 48.42,
+      "confidence": 0.762,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " buka,",
+      "start": 48.42,
+      "end": 48.7,
+      "confidence": 0.739,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " magnetnya",
+      "start": 49.06,
+      "end": 49.44,
+      "confidence": 0.878,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " menjauh,",
+      "start": 49.44,
+      "end": 49.98,
+      "confidence": 0.873,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " lempengnya",
+      "start": 50.22,
+      "end": 50.58,
+      "confidence": 0.959,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " lepas,",
+      "start": 50.58,
+      "end": 50.9,
+      "confidence": 0.982,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " sirenanya",
+      "start": 51.32,
+      "end": 51.7,
+      "confidence": 0.485,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " bunyi,",
+      "start": 51.7,
+      "end": 52.08,
+      "confidence": 0.735,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " namanya",
+      "start": 52.54,
+      "end": 52.9,
+      "confidence": 0.964,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " sensor",
+      "start": 52.9,
+      "end": 53.36,
+      "confidence": 0.816,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " pintu.",
+      "start": 53.36,
+      "end": 53.92,
+      "confidence": 0.989,
+      "sentenceId": "S13"
+    },
+    {
+      "text": " Eh,",
+      "start": 53.92,
+      "end": 54.88,
+      "confidence": 0.524,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " malingnya",
+      "start": 55.2,
+      "end": 55.62,
+      "confidence": 0.83,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " nggak",
+      "start": 55.62,
+      "end": 55.72,
+      "confidence": 0.382,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " buka",
+      "start": 55.72,
+      "end": 56.0,
+      "confidence": 0.839,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " pintu,",
+      "start": 56.0,
+      "end": 56.56,
+      "confidence": 0.886,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " dia",
+      "start": 56.88,
+      "end": 56.96,
+      "confidence": 0.978,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " mecahin",
+      "start": 56.96,
+      "end": 57.34,
+      "confidence": 0.723,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " jendela.",
+      "start": 57.34,
+      "end": 57.74,
+      "confidence": 0.816,
+      "sentenceId": "S14"
+    },
+    {
+      "text": " Jadi",
+      "start": 58.24,
+      "end": 58.7,
+      "confidence": 0.954,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " di",
+      "start": 58.7,
+      "end": 59.06,
+      "confidence": 0.297,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " pojok",
+      "start": 59.06,
+      "end": 59.38,
+      "confidence": 0.812,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " ruangan",
+      "start": 59.38,
+      "end": 59.72,
+      "confidence": 0.96,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " kamu",
+      "start": 59.72,
+      "end": 60.1,
+      "confidence": 0.608,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " pasang",
+      "start": 60.1,
+      "end": 60.52,
+      "confidence": 0.976,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " kotak",
+      "start": 60.52,
+      "end": 60.76,
+      "confidence": 0.94,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " kecil,",
+      "start": 60.76,
+      "end": 61.1,
+      "confidence": 0.982,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " tutupnya",
+      "start": 61.44,
+      "end": 61.88,
+      "confidence": 0.951,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " plastik",
+      "start": 61.88,
+      "end": 62.34,
+      "confidence": 0.93,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " penuh",
+      "start": 62.34,
+      "end": 62.78,
+      "confidence": 0.954,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " kotak",
+      "start": 62.78,
+      "end": 63.06,
+      "confidence": 0.968,
+      "sentenceId": "S15"
+    },
+    {
+      "text": "-kotak",
+      "start": 63.06,
+      "end": 63.24,
+      "confidence": 0.832,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " kecil.",
+      "start": 63.24,
+      "end": 63.62,
+      "confidence": 0.997,
+      "sentenceId": "S15"
+    },
+    {
+      "text": " Tiap",
+      "start": 63.92,
+      "end": 64.24,
+      "confidence": 0.887,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " kotak",
+      "start": 64.24,
+      "end": 64.62,
+      "confidence": 0.988,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " ngelihat",
+      "start": 64.62,
+      "end": 64.98,
+      "confidence": 0.762,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " satu",
+      "start": 64.98,
+      "end": 65.36,
+      "confidence": 0.909,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " jalur",
+      "start": 65.36,
+      "end": 65.7,
+      "confidence": 0.83,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " di",
+      "start": 65.7,
+      "end": 65.82,
+      "confidence": 0.663,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " ruangan.",
+      "start": 65.82,
+      "end": 66.18,
+      "confidence": 0.991,
+      "sentenceId": "S16"
+    },
+    {
+      "text": " Kalau",
+      "start": 66.54,
+      "end": 66.82,
+      "confidence": 0.662,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " ada",
+      "start": 66.82,
+      "end": 67.02,
+      "confidence": 0.986,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " yang",
+      "start": 67.02,
+      "end": 67.16,
+      "confidence": 0.998,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " hangat",
+      "start": 67.16,
+      "end": 67.52,
+      "confidence": 0.919,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " kayak",
+      "start": 67.52,
+      "end": 67.7,
+      "confidence": 0.643,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " badan",
+      "start": 67.7,
+      "end": 67.98,
+      "confidence": 0.817,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " orang",
+      "start": 67.98,
+      "end": 68.24,
+      "confidence": 0.834,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " pindah",
+      "start": 68.24,
+      "end": 68.72,
+      "confidence": 0.909,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " dari",
+      "start": 68.72,
+      "end": 68.86,
+      "confidence": 0.979,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " satu",
+      "start": 68.86,
+      "end": 69.1,
+      "confidence": 0.99,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " jalur",
+      "start": 69.1,
+      "end": 69.46,
+      "confidence": 0.994,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " ke",
+      "start": 69.46,
+      "end": 69.58,
+      "confidence": 0.985,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " jalur",
+      "start": 69.58,
+      "end": 69.82,
+      "confidence": 0.956,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " sebelahnya,",
+      "start": 69.82,
+      "end": 70.36,
+      "confidence": 0.941,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " alarnya",
+      "start": 70.72,
+      "end": 70.98,
+      "confidence": 0.561,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " bunyi.",
+      "start": 70.98,
+      "end": 71.52,
+      "confidence": 0.581,
+      "sentenceId": "S17"
+    },
+    {
+      "text": " Namanya",
+      "start": 71.96,
+      "end": 72.34,
+      "confidence": 0.952,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " sensor",
+      "start": 72.34,
+      "end": 72.84,
+      "confidence": 0.522,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " gerak,",
+      "start": 72.84,
+      "end": 73.24,
+      "confidence": 0.921,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " sekarang",
+      "start": 73.62,
+      "end": 73.98,
+      "confidence": 0.982,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " rumahmu",
+      "start": 73.98,
+      "end": 74.56,
+      "confidence": 0.65,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " udah",
+      "start": 74.56,
+      "end": 74.74,
+      "confidence": 0.913,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " bisa",
+      "start": 74.74,
+      "end": 75.1,
+      "confidence": 0.982,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " jaga",
+      "start": 75.1,
+      "end": 75.38,
+      "confidence": 0.907,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " dirinya",
+      "start": 75.38,
+      "end": 75.72,
+      "confidence": 0.97,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " sendiri.",
+      "start": 75.72,
+      "end": 76.06,
+      "confidence": 0.978,
+      "sentenceId": "S18"
+    },
+    {
+      "text": " Sampai",
+      "start": 76.6,
+      "end": 76.88,
+      "confidence": 0.925,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " hujan",
+      "start": 76.88,
+      "end": 77.16,
+      "confidence": 0.885,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " deras",
+      "start": 77.16,
+      "end": 77.76,
+      "confidence": 0.789,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " terus",
+      "start": 77.76,
+      "end": 78.02,
+      "confidence": 0.715,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " mati",
+      "start": 78.02,
+      "end": 78.34,
+      "confidence": 0.918,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " lampu,",
+      "start": 78.34,
+      "end": 78.82,
+      "confidence": 0.656,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " kamera",
+      "start": 79.3,
+      "end": 79.56,
+      "confidence": 0.974,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " sama",
+      "start": 79.56,
+      "end": 79.82,
+      "confidence": 0.997,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " DVR",
+      "start": 79.82,
+      "end": 80.26,
+      "confidence": 0.684,
+      "sentenceId": "S19"
+    },
+    {
+      "text": "-nya",
+      "start": 80.26,
+      "end": 80.4,
+      "confidence": 0.75,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " ikut",
+      "start": 80.4,
+      "end": 80.6,
+      "confidence": 0.973,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " mati.",
+      "start": 80.6,
+      "end": 81.12,
+      "confidence": 0.894,
+      "sentenceId": "S19"
+    },
+    {
+      "text": " Biar",
+      "start": 81.12,
+      "end": 81.86,
+      "confidence": 0.43,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " tetap",
+      "start": 81.86,
+      "end": 82.1,
+      "confidence": 0.918,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " nyala,",
+      "start": 82.1,
+      "end": 82.44,
+      "confidence": 0.796,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " kamu",
+      "start": 82.74,
+      "end": 82.84,
+      "confidence": 0.984,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " sambung",
+      "start": 82.84,
+      "end": 83.28,
+      "confidence": 0.847,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " ke",
+      "start": 83.28,
+      "end": 83.38,
+      "confidence": 0.982,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " kotak",
+      "start": 83.38,
+      "end": 83.7,
+      "confidence": 0.93,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " yang",
+      "start": 83.7,
+      "end": 83.86,
+      "confidence": 0.956,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " ada",
+      "start": 83.86,
+      "end": 84.18,
+      "confidence": 0.955,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " akinya.",
+      "start": 84.18,
+      "end": 84.62,
+      "confidence": 0.636,
+      "sentenceId": "S20"
+    },
+    {
+      "text": " Pas",
+      "start": 85.04,
+      "end": 85.3,
+      "confidence": 0.76,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " listrik",
+      "start": 85.3,
+      "end": 85.6,
+      "confidence": 0.788,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " nyala,",
+      "start": 85.6,
+      "end": 85.98,
+      "confidence": 0.891,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " akinya",
+      "start": 86.28,
+      "end": 86.5,
+      "confidence": 0.973,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " ngecas,",
+      "start": 86.5,
+      "end": 86.84,
+      "confidence": 0.574,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " pas",
+      "start": 87.32,
+      "end": 87.42,
+      "confidence": 0.99,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " mati",
+      "start": 87.42,
+      "end": 87.68,
+      "confidence": 0.907,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " lampu,",
+      "start": 87.68,
+      "end": 88.08,
+      "confidence": 0.894,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " dia",
+      "start": 88.3,
+      "end": 88.46,
+      "confidence": 0.891,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " yang",
+      "start": 88.46,
+      "end": 88.66,
+      "confidence": 0.748,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " ngasih",
+      "start": 88.66,
+      "end": 88.88,
+      "confidence": 0.595,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " listrik.",
+      "start": 88.88,
+      "end": 89.24,
+      "confidence": 0.98,
+      "sentenceId": "S21"
+    },
+    {
+      "text": " Namanya",
+      "start": 89.66,
+      "end": 90.02,
+      "confidence": 0.963,
+      "sentenceId": "S22"
+    },
+    {
+      "text": " UPS.",
+      "start": 90.02,
+      "end": 90.82,
+      "confidence": 0.672,
+      "sentenceId": "S22"
+    },
+    {
+      "text": " Terus",
+      "start": 91.36,
+      "end": 91.7,
+      "confidence": 0.972,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " pas",
+      "start": 91.7,
+      "end": 92.06,
+      "confidence": 0.944,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " malem",
+      "start": 92.06,
+      "end": 92.46,
+      "confidence": 0.826,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " layarnya",
+      "start": 92.46,
+      "end": 92.78,
+      "confidence": 0.911,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " hitam",
+      "start": 92.78,
+      "end": 93.16,
+      "confidence": 0.879,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " semua,",
+      "start": 93.16,
+      "end": 93.5,
+      "confidence": 0.912,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " nggak",
+      "start": 93.9,
+      "end": 94.0,
+      "confidence": 0.454,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " ada",
+      "start": 94.0,
+      "end": 94.18,
+      "confidence": 0.997,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " cahaya,",
+      "start": 94.18,
+      "end": 94.66,
+      "confidence": 0.953,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " kameranya",
+      "start": 94.92,
+      "end": 95.28,
+      "confidence": 0.835,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " nggak",
+      "start": 95.28,
+      "end": 95.42,
+      "confidence": 0.928,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " bisa",
+      "start": 95.42,
+      "end": 95.64,
+      "confidence": 0.997,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " lihat.",
+      "start": 95.64,
+      "end": 95.94,
+      "confidence": 0.822,
+      "sentenceId": "S23"
+    },
+    {
+      "text": " Solusinya,",
+      "start": 96.46,
+      "end": 97.12,
+      "confidence": 0.807,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " disekeliling",
+      "start": 97.38,
+      "end": 97.78,
+      "confidence": 0.647,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " lensanya",
+      "start": 97.78,
+      "end": 98.36,
+      "confidence": 0.788,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " di",
+      "start": 98.36,
+      "end": 98.54,
+      "confidence": 0.897,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " pasang",
+      "start": 98.54,
+      "end": 98.96,
+      "confidence": 0.967,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " lampu",
+      "start": 98.96,
+      "end": 99.22,
+      "confidence": 0.929,
+      "sentenceId": "S24"
+    },
+    {
+      "text": "-lampu",
+      "start": 99.22,
+      "end": 99.44,
+      "confidence": 0.748,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " kecil.",
+      "start": 99.44,
+      "end": 99.78,
+      "confidence": 0.993,
+      "sentenceId": "S24"
+    },
+    {
+      "text": " Cahayanya",
+      "start": 100.28,
+      "end": 100.78,
+      "confidence": 0.823,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " hampir",
+      "start": 100.78,
+      "end": 101.28,
+      "confidence": 0.745,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " nggak",
+      "start": 101.28,
+      "end": 101.42,
+      "confidence": 0.951,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " kelihatan",
+      "start": 101.42,
+      "end": 101.84,
+      "confidence": 0.955,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " sama",
+      "start": 101.84,
+      "end": 102.02,
+      "confidence": 0.981,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " matak",
+      "start": 102.02,
+      "end": 102.32,
+      "confidence": 0.402,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " kamu,",
+      "start": 102.32,
+      "end": 102.58,
+      "confidence": 0.979,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " cuma",
+      "start": 102.88,
+      "end": 103.0,
+      "confidence": 0.96,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " merah",
+      "start": 103.0,
+      "end": 103.3,
+      "confidence": 0.675,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " redub.",
+      "start": 103.3,
+      "end": 103.7,
+      "confidence": 0.746,
+      "sentenceId": "S25"
+    },
+    {
+      "text": " Padahal",
+      "start": 104.04,
+      "end": 104.64,
+      "confidence": 0.915,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " buat",
+      "start": 104.64,
+      "end": 104.84,
+      "confidence": 0.725,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " kamera",
+      "start": 104.84,
+      "end": 105.24,
+      "confidence": 0.962,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " itu",
+      "start": 105.24,
+      "end": 105.6,
+      "confidence": 0.627,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " terang",
+      "start": 105.6,
+      "end": 106.04,
+      "confidence": 0.968,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " kayak",
+      "start": 106.04,
+      "end": 106.24,
+      "confidence": 0.739,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " siang,",
+      "start": 106.24,
+      "end": 106.62,
+      "confidence": 0.907,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " namanya",
+      "start": 107.1,
+      "end": 107.5,
+      "confidence": 0.987,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " lampu",
+      "start": 107.5,
+      "end": 108.14,
+      "confidence": 0.926,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " infra",
+      "start": 108.14,
+      "end": 108.44,
+      "confidence": 0.357,
+      "sentenceId": "S26"
+    },
+    {
+      "text": "-merah.",
+      "start": 108.44,
+      "end": 108.82,
+      "confidence": 0.855,
+      "sentenceId": "S26"
+    },
+    {
+      "text": " Tapi",
+      "start": 108.82,
+      "end": 109.64,
+      "confidence": 0.697,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " siang",
+      "start": 109.64,
+      "end": 110.12,
+      "confidence": 0.849,
+      "sentenceId": "S27"
+    },
+    {
+      "text": "-siang",
+      "start": 110.12,
+      "end": 110.38,
+      "confidence": 0.805,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " matahari",
+      "start": 110.38,
+      "end": 110.88,
+      "confidence": 0.876,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " juga",
+      "start": 110.88,
+      "end": 111.1,
+      "confidence": 0.978,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " bahwa",
+      "start": 111.1,
+      "end": 111.44,
+      "confidence": 0.688,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " cahaya",
+      "start": 111.44,
+      "end": 111.78,
+      "confidence": 0.88,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " itu,",
+      "start": 111.78,
+      "end": 112.1,
+      "confidence": 0.983,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " warnanya",
+      "start": 112.54,
+      "end": 112.8,
+      "confidence": 0.954,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " jadi",
+      "start": 112.8,
+      "end": 113.04,
+      "confidence": 0.878,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " ngacok,",
+      "start": 113.04,
+      "end": 113.54,
+      "confidence": 0.78,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " merah",
+      "start": 113.74,
+      "end": 114.0,
+      "confidence": 0.831,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " jadi",
+      "start": 114.0,
+      "end": 114.22,
+      "confidence": 0.896,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " ping.",
+      "start": 114.22,
+      "end": 114.5,
+      "confidence": 0.72,
+      "sentenceId": "S27"
+    },
+    {
+      "text": " Untungnya,",
+      "start": 115.06,
+      "end": 115.7,
+      "confidence": 0.966,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " di",
+      "start": 115.88,
+      "end": 115.92,
+      "confidence": 0.787,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " belakang",
+      "start": 115.92,
+      "end": 116.2,
+      "confidence": 0.965,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " lensa",
+      "start": 116.2,
+      "end": 116.66,
+      "confidence": 0.881,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " ada",
+      "start": 116.66,
+      "end": 117.02,
+      "confidence": 0.94,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " kaca",
+      "start": 117.02,
+      "end": 117.28,
+      "confidence": 0.686,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " kecil.",
+      "start": 117.28,
+      "end": 117.68,
+      "confidence": 0.852,
+      "sentenceId": "S28"
+    },
+    {
+      "text": " Pas",
+      "start": 118.06,
+      "end": 118.22,
+      "confidence": 0.566,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " siang,",
+      "start": 118.22,
+      "end": 118.62,
+      "confidence": 0.755,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " dia",
+      "start": 118.72,
+      "end": 118.84,
+      "confidence": 0.445,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " nahan",
+      "start": 118.84,
+      "end": 119.14,
+      "confidence": 0.675,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " cahaya",
+      "start": 119.14,
+      "end": 119.58,
+      "confidence": 0.993,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " itu,",
+      "start": 119.58,
+      "end": 119.94,
+      "confidence": 0.976,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " pas",
+      "start": 120.26,
+      "end": 120.38,
+      "confidence": 0.977,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " malem",
+      "start": 120.38,
+      "end": 120.78,
+      "confidence": 0.771,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " dia",
+      "start": 120.78,
+      "end": 121.02,
+      "confidence": 0.713,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " gecer",
+      "start": 121.02,
+      "end": 121.42,
+      "confidence": 0.472,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " sendiri.",
+      "start": 121.42,
+      "end": 121.82,
+      "confidence": 0.981,
+      "sentenceId": "S29"
+    },
+    {
+      "text": " Makanya,",
+      "start": 122.36,
+      "end": 122.7,
+      "confidence": 0.768,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " pas",
+      "start": 123.0,
+      "end": 123.1,
+      "confidence": 0.958,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " kameranya",
+      "start": 123.1,
+      "end": 123.52,
+      "confidence": 0.927,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " bunyi",
+      "start": 123.52,
+      "end": 123.84,
+      "confidence": 0.603,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " klik,",
+      "start": 123.84,
+      "end": 124.22,
+      "confidence": 0.777,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " terus",
+      "start": 124.46,
+      "end": 124.6,
+      "confidence": 0.975,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " gambarnya",
+      "start": 124.6,
+      "end": 125.02,
+      "confidence": 0.924,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " jadi",
+      "start": 125.02,
+      "end": 125.28,
+      "confidence": 0.981,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " hitam",
+      "start": 125.28,
+      "end": 125.54,
+      "confidence": 0.928,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " putih.",
+      "start": 125.54,
+      "end": 125.9,
+      "confidence": 0.867,
+      "sentenceId": "S30"
+    },
+    {
+      "text": " Namanya",
+      "start": 126.38,
+      "end": 126.74,
+      "confidence": 0.972,
+      "sentenceId": "S31"
+    },
+    {
+      "text": " filter",
+      "start": 126.74,
+      "end": 127.3,
+      "confidence": 0.462,
+      "sentenceId": "S31"
+    },
+    {
+      "text": " infra",
+      "start": 127.3,
+      "end": 127.7,
+      "confidence": 0.482,
+      "sentenceId": "S31"
+    },
+    {
+      "text": "-merah.",
+      "start": 127.7,
+      "end": 128.14,
+      "confidence": 0.729,
+      "sentenceId": "S31"
+    },
+    {
+      "text": " Satu",
+      "start": 128.46,
+      "end": 128.72,
+      "confidence": 0.914,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " lagi,",
+      "start": 128.72,
+      "end": 129.02,
+      "confidence": 0.995,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " jangan",
+      "start": 129.48,
+      "end": 129.6,
+      "confidence": 0.96,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " pasang",
+      "start": 129.6,
+      "end": 130.06,
+      "confidence": 0.978,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " kameranya",
+      "start": 130.06,
+      "end": 130.6,
+      "confidence": 0.964,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " di",
+      "start": 130.6,
+      "end": 130.76,
+      "confidence": 0.532,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " balik",
+      "start": 130.76,
+      "end": 131.0,
+      "confidence": 0.872,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " kaca",
+      "start": 131.0,
+      "end": 131.22,
+      "confidence": 0.859,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " jendela,",
+      "start": 131.22,
+      "end": 131.68,
+      "confidence": 0.866,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " cahaya",
+      "start": 132.24,
+      "end": 132.48,
+      "confidence": 0.987,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " lampunya",
+      "start": 132.48,
+      "end": 132.92,
+      "confidence": 0.77,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " mantul",
+      "start": 132.92,
+      "end": 133.48,
+      "confidence": 0.975,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " di",
+      "start": 133.48,
+      "end": 133.64,
+      "confidence": 0.972,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " kaca.",
+      "start": 133.64,
+      "end": 133.9,
+      "confidence": 0.954,
+      "sentenceId": "S32"
+    },
+    {
+      "text": " Gambarnya",
+      "start": 134.24,
+      "end": 134.56,
+      "confidence": 0.804,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " jadi",
+      "start": 134.56,
+      "end": 134.82,
+      "confidence": 0.971,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " putih",
+      "start": 134.82,
+      "end": 135.12,
+      "confidence": 0.992,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " semua,",
+      "start": 135.12,
+      "end": 135.32,
+      "confidence": 0.96,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " pasang",
+      "start": 135.9,
+      "end": 136.18,
+      "confidence": 0.994,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " di",
+      "start": 136.18,
+      "end": 136.28,
+      "confidence": 0.884,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " luar.",
+      "start": 136.28,
+      "end": 136.68,
+      "confidence": 0.972,
+      "sentenceId": "S33"
+    },
+    {
+      "text": " Selamat,",
+      "start": 136.68,
+      "end": 137.42,
+      "confidence": 0.941,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " kamu",
+      "start": 137.8,
+      "end": 138.02,
+      "confidence": 0.924,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " udah",
+      "start": 138.02,
+      "end": 138.22,
+      "confidence": 0.573,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " bikin",
+      "start": 138.22,
+      "end": 138.62,
+      "confidence": 0.919,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " CCTV",
+      "start": 138.62,
+      "end": 139.1,
+      "confidence": 0.827,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " rumah.",
+      "start": 139.1,
+      "end": 139.54,
+      "confidence": 0.447,
+      "sentenceId": "S34"
+    },
+    {
+      "text": " Abis",
+      "start": 140.04,
+      "end": 140.26,
+      "confidence": 0.925,
+      "sentenceId": "S35"
+    },
+    {
+      "text": " ini",
+      "start": 140.26,
+      "end": 140.5,
+      "confidence": 0.994,
+      "sentenceId": "S35"
+    },
+    {
+      "text": " mau",
+      "start": 140.5,
+      "end": 140.74,
+      "confidence": 0.706,
+      "sentenceId": "S35"
+    },
+    {
+      "text": " kita",
+      "start": 140.74,
+      "end": 140.92,
+      "confidence": 0.994,
+      "sentenceId": "S35"
+    },
+    {
+      "text": " bongkar",
+      "start": 140.92,
+      "end": 141.18,
+      "confidence": 0.588,
+      "sentenceId": "S35"
+    },
+    {
+      "text": " apa?",
+      "start": 141.18,
+      "end": 141.48,
+      "confidence": 0.989,
+      "sentenceId": "S35"
+    }
+  ],
+  "language": "id",
+  "duration": 142.289
+}

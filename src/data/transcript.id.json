@@ -1,0 +1,142 @@
+{
+  "language": "id",
+  "durationSec": 142.29,
+  "sourceFile": "public/audio/voiceover.mp3",
+  "method": "faster-whisper base (int8, CPU)",
+  "wordTimestamps": true,
+  "sentences": [
+    {
+      "sentenceId": "S01",
+      "text": "Kalo kamu pasang kamera di depan pintu, terus kabelnya kamu sambung ke TV, kamu udah punya CCTV.",
+      "start": 0.0,
+      "end": 6.0
+    },
+    {
+      "sentenceId": "S02",
+      "text": "Masalahnya, TV nya cuma nampilin yang lagi terjadi.",
+      "start": 6.84,
+      "end": 9.56
+    },
+    {
+      "sentenceId": "S03",
+      "text": "Kamu tinggal tidur, malingnya lewat nggak ada yang lihat.",
+      "start": 10.2,
+      "end": 12.66
+    },
+    {
+      "sentenceId": "S04",
+      "text": "Biar kerekam, kameranya kamu sambung ke kotak yang ada hardisnya.",
+      "start": 13.14,
+      "end": 17.0
+    },
+    {
+      "sentenceId": "S05",
+      "text": "Semua yang dilihat kamera di simpan, bisa kamu putar ulang, namanya DVR.",
+      "start": 17.36,
+      "end": 22.3
+    },
+    {
+      "sentenceId": "S06",
+      "text": "Tapi malingnya nggak lewat depan, dia lewat belakang yang nggak kelihatan kamera.",
+      "start": 22.76,
+      "end": 26.68
+    },
+    {
+      "sentenceId": "S07",
+      "text": "Makanya kamu pasang kamera di tiap sih si rumah. Pandangannya dibikin saling numpuk, biar nggak ada celah.",
+      "start": 27.62,
+      "end": 33.62
+    },
+    {
+      "sentenceId": "S08",
+      "text": "Sayangnya kamera itu diam aja. Pas kamu nonton terkamannya, malingnya udah kabur, sendal kamu ikut ilang.",
+      "start": 34.12,
+      "end": 40.4
+    },
+    {
+      "sentenceId": "S09",
+      "text": "Supaya langsung ketahuan, di pintu kamu tempele magnet. Dikusannya ada 2 lempeng kecil yang nempele gara gara magnet itu.",
+      "start": 40.84,
+      "end": 47.58
+    },
+    {
+      "sentenceId": "S10",
+      "text": "Pintunya di buka, magnetnya menjauh, lempengnya lepas, sirenya bunyi, namanya sensor pintu.",
+      "start": 48.02,
+      "end": 53.92
+    },
+    {
+      "sentenceId": "S11",
+      "text": "Eh, malingnya nggak buka pintu, dia mecahin jendela.",
+      "start": 53.92,
+      "end": 57.74
+    },
+    {
+      "sentenceId": "S12",
+      "text": "Jadi di pojok ruangan kamu pasang kotak kecil, tutupnya plastik penuh kotak kecil. Tiap kotak ngelihat satu jalur di ruangan.",
+      "start": 58.24,
+      "end": 66.18
+    },
+    {
+      "sentenceId": "S13",
+      "text": "Kalau ada yang hangat kayak badan orang pindah dari satu jalur ke jalur sebelahnya, alarnya bunyi. Namanya sensor gerak, sekarang rumahmu udah bisa jaga dirinya sendiri.",
+      "start": 66.54,
+      "end": 76.06
+    },
+    {
+      "sentenceId": "S14",
+      "text": "Sampai hujan deras terus mati lampu, kamera sama DVR nya ikut mati.",
+      "start": 76.6,
+      "end": 81.12
+    },
+    {
+      "sentenceId": "S15",
+      "text": "Biar tetap nyala, kamu sambung ke kotak yang ada akinya. Pas listrik nyala, akinya ngecas, pas mati lampu, dia yang ngasih listrik. Namanya UPS.",
+      "start": 81.86,
+      "end": 90.82
+    },
+    {
+      "sentenceId": "S16",
+      "text": "Terus pas malam layarnya hitam semua, nggak ada cahaya, kameranya nggak bisa lihat. Solusinya, disekeliling lensanya di pasang lampu kecil. Cahayanya hampir nggak kelihatan sama matak kamu, cuma merah redub.",
+      "start": 91.36,
+      "end": 103.7
+    },
+    {
+      "sentenceId": "S17",
+      "text": "Padahal buat kamera itu terang kayak siang, namanya lampu infra -merah.",
+      "start": 104.04,
+      "end": 108.82
+    },
+    {
+      "sentenceId": "S18",
+      "text": "Tapi siang -siang matahari juga bahwa cahaya itu, warnanya jadi ngacok, merah jadi ping.",
+      "start": 109.64,
+      "end": 114.5
+    },
+    {
+      "sentenceId": "S19",
+      "text": "Untungnya, di belakang lensa ada kaca kecil. Pas siang, dia nahan cahaya itu, pas malem dia gecer sendiri.",
+      "start": 115.06,
+      "end": 121.82
+    },
+    {
+      "sentenceId": "S20",
+      "text": "Makanya, pas kameranya bunyi klik, terus gambarnya jadi hitam putih. Namanya filter infra -merah.",
+      "start": 122.36,
+      "end": 128.14
+    },
+    {
+      "sentenceId": "S21",
+      "text": "Satu lagi, jangan pasang kameranya di balik kaca jendela, cahaya lampunya mantul di kaca. Gambarnya jadi putih semua, pasang di luar.",
+      "start": 128.46,
+      "end": 136.68
+    },
+    {
+      "sentenceId": "S22",
+      "text": "Selamat, kamu udah bikin CCTV rumah. Abis ini mau kita bongkar apa?",
+      "start": 137.42,
+      "end": 141.48
+    }
+  ],
+  "notes": "ASR via faster-whisper base model. Beberapa kata ASR memiliki spasi pisah pada kata komposit (mis. 'infra -merah', 'di depan', 'pas malam') yang disesuaikan dalam transkrip corrected. Konfidensi per kata tersimpan di word-timings.raw.json."
+}
