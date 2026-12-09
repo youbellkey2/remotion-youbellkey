@@ -1,5 +1,3 @@
-import { wordTimings } from "./word-timings";
-
 const FPS = 30;
 
 export type Shot = {
