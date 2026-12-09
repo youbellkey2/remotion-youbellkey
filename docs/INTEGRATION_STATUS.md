@@ -40,3 +40,12 @@ Base branch: `main`
 ## Integrity note
 
 The source files are present in this working branch, but staging a source file is not the same as integrating or validating it in a rendered scene. Keep `public/asset-manifest.json` statuses accurate as each asset passes conversion and visual QA.
+
+
+## Documentation checkpoint — 2026-12-10
+
+- Added `docs/ANTIGRAVITY_MASTER_INSTRUCTIONS.md` as the complete production brief for Antigravity.
+- The brief defines the target output, visual direction, vertical framing, camera language, rigged-character and device-interaction requirements, word-level audio alignment, asset licensing, staged production gates, QA/contact-sheet requirements, and Definition of Done.
+- Updated `README.md` with a prominent download badge linking directly to the master instructions, plus the project entry point and current structure.
+- The download link points to this working branch. It will remain tied to this branch until the changes are merged or the link is updated.
+- This documentation update does not mean any new 3D asset conversion, animation, audio alignment, scene production, or final rendering has been completed.
