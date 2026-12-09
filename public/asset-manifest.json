@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "policy": "Source assets are retained separately from optimized runtime GLB files. Verify each source license before public redistribution.",
+  "audio": {
+    "id": "voiceover-main",
+    "path": "public/audio/voiceover.mp3",
+    "source": "repository main branch original MP3",
+    "integrated": false,
+    "notes": "Audio is staged under public/audio. Timeline and exact duration must be derived from the actual file before final composition."
+  },
+  "assets": [
+    {
+      "id": "cctv-blender-source",
+      "role": "CCTV camera source model",
+      "path": "public/source-assets/cctv.blend",
+      "runtimePath": "public/models/cctv-camera.glb",
+      "format": "blend",
+      "license": "USER_SUPPLIED_REPOSITORY_ASSET_LICENSE_UNVERIFIED",
+      "integrated": false,
+      "notes": "Convert and inspect geometry, orientation, scale, materials, and mesh hierarchy before using in hero shots."
+    },
+    {
+      "id": "siren-blender-source",
+      "role": "siren source model",
+      "path": "public/source-assets/Siren.blend",
+      "runtimePath": "public/models/siren.glb",
+      "format": "blend",
+      "license": "USER_SUPPLIED_REPOSITORY_ASSET_LICENSE_UNVERIFIED",
+      "integrated": false
+    },
+    {
+      "id": "toa-siren-blender-source",
+      "role": "TOA siren source model",
+      "path": "public/source-assets/siren-TOA.blend",
+      "runtimePath": "public/models/siren-toa.glb",
+      "format": "blend",
+      "license": "USER_SUPPLIED_REPOSITORY_ASSET_LICENSE_UNVERIFIED",
+      "integrated": false
+    },
+    {
+      "id": "minking-ptz-solidworks-source",
+      "role": "PTZ CCTV camera source model",
+      "path": "public/source-assets/Minking_PTZ_MG-TC25_Camera.SLDPRT",
+      "format": "solidworks",
+      "license": "USER_SUPPLIED_REPOSITORY_ASSET_LICENSE_UNVERIFIED",
+      "integrated": false,
+      "notes": "SolidWorks part is archived as source. Blender does not natively import SLDPRT; requires a compatible CAD conversion path before GLB export."
+    }
+  ]
+}

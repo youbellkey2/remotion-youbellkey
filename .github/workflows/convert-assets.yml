@@ -1,0 +1,40 @@
+name: Convert Blender assets to GLB
+
+on:
+  push:
+    branches:
+      - integration/storytelling-3d-main-assets
+    paths:
+      - "public/source-assets/**"
+      - "scripts/blender_to_glb.py"
+      - ".github/workflows/convert-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: integration/storytelling-3d-main-assets
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+          blender --version
+      - name: Convert source scenes to GLB
+        run: blender --background --python scripts/blender_to_glb.py
+      - name: Commit converted models
+        run: |
+          if git status --short | grep -q "public/models/"; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/models/*.glb
+            git commit -m "chore(assets): convert Blender source models to GLB"
+            git push
+          else
+            echo "No converted model changes."
+          fi
