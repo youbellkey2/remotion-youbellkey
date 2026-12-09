@@ -82,7 +82,7 @@ const Room: React.FC = () => {
 
         {/* Animated human placeholder */}
         {personVisible > 0.01 && (
-          <AssetModel src={staticFile("/models/characters/vuena-characters/GLB/blocky_01_hero.glb")} position={[personX, 0, 1.15]} rotation={[0, 0, 0]} scale={0.5} />
+          <AssetModel src={staticFile("/models/characters/vuena-characters/GLB/blocky_01_hero.glb")} position={[personX, 0, 1.15]} rotation={[0, 0, 0]} scale={0.5} animation="walk" />
         )}
 
         {/* Visible cable route down the wall and behind the cabinet */}
